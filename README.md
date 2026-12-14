@@ -1,6 +1,6 @@
 # dGLAd-AMP
 
-**Guided Latent Diffusion Model for Antimicrobial Peptide Generation**
+**Dual Guided Latent Diffusion Model for Antimicrobial Peptide Generation**
 
 dGLAd-AMP supports de novo peptide sequence generation and analog-based design. It embeds sequences with ESM-2, compresses the embeddings with a variational autoencoder (VAE), and conditions latent diffusion on antimicrobial peptide (AMP) status and minimum inhibitory concentration (MIC).
 
