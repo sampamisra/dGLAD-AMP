@@ -1,17 +1,17 @@
-# GLAD-AMP
+# dGLAd-AMP
 
 **Guided Latent Diffusion Model for Antimicrobial Peptide Generation**
 
-GLAD-AMP supports de novo peptide sequence generation and analog-based design. It embeds sequences with ESM-2, compresses the embeddings with a variational autoencoder (VAE), and conditions latent diffusion on antimicrobial peptide (AMP) status and minimum inhibitory concentration (MIC).
+dGLAd-AMP supports de novo peptide sequence generation and analog-based design. It embeds sequences with ESM-2, compresses the embeddings with a variational autoencoder (VAE), and conditions latent diffusion on antimicrobial peptide (AMP) status and minimum inhibitory concentration (MIC).
 
 ## Setup
 
-You need access to this private repository, Python, Git, and [Git LFS](https://git-lfs.com/). The released checkpoint was trained on a GPU. To train GLAD-AMP on a GPU, install a PyTorch build compatible with your GPU.
+You need access to this private repository, Python, Git, and [Git LFS](https://git-lfs.com/). The released checkpoint was trained on a GPU. To train dGLAd-AMP on a GPU, install a PyTorch build compatible with your GPU.
 
 ~~~shell
 git lfs install
-git clone https://github.com/sampamisra/GLAD-AMP.git
-cd GLAD-AMP
+git clone https://github.com/sampamisra/dGLAd-AMP.git
+cd dGLAd-AMP
 git lfs pull
 python -m venv .venv
 ~~~
