@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+.env
+.env.*
+.vscode/
+.ipynb_checkpoints/
+*.log
+/data/latents/
+/checkpoints/*
+!/checkpoints/diff_scaled/
+/checkpoints/diff_scaled/*
+!/checkpoints/diff_scaled/diff_final.pt
+/results/
+/runs/
