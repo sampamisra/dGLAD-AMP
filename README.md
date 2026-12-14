@@ -6,7 +6,7 @@ GLAD-AMP supports de novo peptide sequence generation and analog-based design. I
 
 ## Setup
 
-You need access to this private repository, Python, Git, and [Git LFS](https://git-lfs.com/). The framework tests were run with Python 3.12 on CPU. For GPU use, install the PyTorch build appropriate for your system.
+You need access to this private repository, Python, Git, and [Git LFS](https://git-lfs.com/). The released checkpoint was trained on a GPU. To train GLAD-AMP on a GPU, install a PyTorch build compatible with your GPU.
 
 ~~~shell
 git lfs install
@@ -22,6 +22,8 @@ Activate the environment with `.\.venv\Scripts\Activate.ps1` in Windows PowerShe
 python -m pip install -r requirements.txt
 python -m pytest amp_ldm/tests -q
 ~~~
+
+The framework tests passed on CPU with Python 3.12.
 
 ## Use the trained model
 
