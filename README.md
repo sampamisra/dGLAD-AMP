@@ -6,7 +6,7 @@ dGLAD-AMP supports de novo peptide sequence generation and analog-based design. 
 
 ## Setup
 
-You need access to this private repository, Python, Git, and [Git LFS](https://git-lfs.com/). The released checkpoint was trained on a GPU. To train dGLAD-AMP on a GPU, install a PyTorch build compatible with your GPU.
+You need Python, Git, and [Git LFS](https://git-lfs.com/). The released checkpoint was trained on a GPU. To train dGLAD-AMP on a GPU, install a PyTorch build compatible with your GPU.
 
 ~~~shell
 git lfs install
@@ -60,6 +60,19 @@ python -m amp_ldm.scripts.train_diffusion train --help
 | `MIC_train.csv`, `MIC_test.csv` | Prepared MIC benchmark splits | Sequence, `log10_MIC`, Label |
 
 The training inputs are project-prepared tables based on GRAMPA, DRAMP, and UniProt/Swiss-Prot. The AMP and MIC benchmark splits are separate files and are not inputs to the default training commands.
+
+### Benchmark reporting
+
+| Dataset | Training rows | Distinct training sequences | Test rows | Exact train/test sequence matches |
+| --- | ---: | ---: | ---: | ---: |
+| AMP | 20,035 | 20,034 | 2,227 | 0 |
+| MIC | 3,099 | 3,099 | 345 | 0 |
+
+The AMP training CSV contains one duplicate row. Counts refer to the files as released. The overlap check compares exact sequence strings within each benchmark. It does not establish independence from the broader generative training data.
+
+The released files include benchmark labels. The per-example ensemble predictions used to calculate classifier and regression performance are absent from this release. The framework tests do not reproduce those performance estimates.
+
+**Unit note.** The CSV columns do not specify the concentration unit. All 3,444 benchmark MIC values agree with the corresponding log10 values in `mic_data.csv` within 0.00001. This numerical agreement alone cannot establish the original unit. The mass concentration labels in code comments require confirmation against the source metadata.
 
 ## Repository layout and scope
 
