@@ -43,4 +43,4 @@ python -m amp_ldm.scripts.train_diffusion train --help
 
 ## Data
 
-`data/` contains training files and AMP and MIC benchmark splits derived from GRAMPA, DRAMP, and UniProt/Swiss-Prot. The release excludes the ensemble predictions used for Figure S3. The MIC concentration unit remains unverified.
+`data/` contains training files and AMP and MIC benchmark splits derived from GRAMPA, DRAMP, and UniProt/Swiss-Prot. The release excludes the ensemble predictions used for Figure S3.
