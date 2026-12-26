@@ -53,7 +53,7 @@ python -m amp_ldm.scripts.train_diffusion train --help
 
 | Files under `data/` | Role | Columns used |
 | --- | --- | --- |
-| `mic_data.csv` | MIC input for model training | sequence, value (log10 MIC in µg/mL) |
+| `mic_data.csv` | MIC input for model training | sequence, value (log10 MIC, see unit note below) |
 | `unlabelled_positive.csv`, `unlabelled_negative.csv` | AMP-positive and AMP-negative training inputs | Sequence (class comes from the input file) |
 | `Uniprot_0_25_train.csv`, `Uniprot_0_25_val.csv` | Unlabeled background sequence splits | Sequence |
 | `AMP_train.csv`, `AMP_test.csv` | Prepared AMP classification benchmark splits | Sequence, Label |
