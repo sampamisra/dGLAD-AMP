@@ -1,4 +1,4 @@
-# pretrain_mic_regression.py
+# train_mic_regressor.py
 # MIC regressor using VeltriNet (Conv1d + LSTM)
 # Train : data/MIC_train.csv
 # Test  : data/MIC_test.csv

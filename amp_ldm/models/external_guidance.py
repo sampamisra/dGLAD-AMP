@@ -24,7 +24,7 @@ import torch.nn as nn
 log = logging.getLogger(__name__)
 
 # ---------------------------------------------------------------------------
-# AMP classifier architecture  (mirrors pretrain_amp_classifier.py)
+# AMP classifier architecture  (mirrors scripts/train_amp_classifier.py)
 # ---------------------------------------------------------------------------
 
 VOCAB_SIZE_AMP = 21   # 0=PAD, 1-20=ACDEFGHIKLMNPQRSTVWY
@@ -69,7 +69,7 @@ class NoConvAmpClassifier(nn.Module):
 
 
 # ---------------------------------------------------------------------------
-# MIC regressor architecture  (mirrors pretrain_mic_regression.py)
+# MIC regressor architecture  (mirrors scripts/train_mic_regressor.py)
 # ---------------------------------------------------------------------------
 
 VOCAB_SIZE_MIC = 21   # 0=PAD, 1-20=ACDEFGHIKLMNPQRSTVWY

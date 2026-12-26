@@ -41,6 +41,28 @@ python -m amp_ldm.scripts.compute_latent_scale --help
 python -m amp_ldm.scripts.train_diffusion train --help
 ~~~
 
+## Sequence-level predictors
+
+The AMP classifier and the MIC regressor are trained and tested separately from
+the diffusion model. Each `train_` script runs 10-fold cross-validation and then
+refits a single model on all of the training data. Each `test_` script scores the
+saved fold checkpoints on the held-out split and writes the metric tables and a
+prediction file for the figures.
+
+~~~shell
+python -m amp_ldm.scripts.train_amp_classifier
+python -m amp_ldm.scripts.test_amp_classifier --out results/amp_classifier
+
+python -m amp_ldm.scripts.train_mic_regressor
+python -m amp_ldm.scripts.test_mic_regressor --out results/mic_regressor
+~~~
+
+The classifier is trained on `data/AMP_train.csv` and tested on `data/AMP_test.csv`.
+The regressor is trained on `data/MIC_train.csv` and tested on `data/MIC_test.csv`,
+with the continuous `log10_MIC` column as the target. Checkpoints are written to
+`model_B_fixed_same_eval/` and `model_mic_regression/`; pass `--ckpt-dir` to the
+`test_` scripts to read them from elsewhere. Both `test_` scripts take `--help`.
+
 ## Data
 
 `data/` contains training files and AMP and MIC benchmark splits derived from GRAMPA, DRAMP, and UniProt/Swiss-Prot. Run `python amp_ldm/tests/test_figure_s3.py` to check all 11 Figure S3 metrics from aggregate statistics. Individual predictions are excluded.

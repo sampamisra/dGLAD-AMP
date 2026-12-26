@@ -1,4 +1,4 @@
-# pretrain_amp_classifier.py
+# train_amp_classifier.py
 # Same architecture and training logic as the existing NoConvAmpClassifier
 # Data: data/AMP_train.csv  /  data/AMP_test.csv
 
