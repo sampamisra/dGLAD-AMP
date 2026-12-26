@@ -108,7 +108,7 @@ class PredictorConfig:
     # AMP head (binary classification)
     amp_hidden_dims: List[int] = field(default_factory=lambda: [256, 128])
 
-    # MIC head (scalar regression, log10 μg/mL)
+    # MIC head (scalar regression, log10 MIC in μM)
     mic_hidden_dims: List[int] = field(default_factory=lambda: [256, 128])
     dropout: float = 0.1
 
